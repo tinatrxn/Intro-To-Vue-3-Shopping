@@ -1,4 +1,4 @@
-# my-vue-app
+# Intro-To-Vue-3 App from Vue Mastery
 
 This template should help get you started developing with Vue 3 in Vite.
 
